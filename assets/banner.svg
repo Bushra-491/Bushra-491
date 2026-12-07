@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Bushra Saleem, Python and AI Developer, LLM applications">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#glow)"/>
+
+  <!-- window bar -->
+  <circle cx="36" cy="34" r="6" fill="#ff5f56"/>
+  <circle cx="58" cy="34" r="6" fill="#ffbd2e"/>
+  <circle cx="80" cy="34" r="6" fill="#27c93f"/>
+  <text x="104" y="39" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#6e7681">~/bushra/profile</text>
+
+  <!-- name -->
+  <text x="60" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#f0f6fc" opacity="0">
+    Bushra Saleem
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.1s" fill="freeze"/>
+  </text>
+
+  <text x="60" y="176" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="24" fill="#2dd4bf" opacity="0">
+    Python &amp; AI Developer  /  LLM applications
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.5s" fill="freeze"/>
+  </text>
+
+  <text x="60" y="214" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#8b949e" opacity="0">
+    $ build baseline → measure on real tests → improve one thing → explain why
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.9s" fill="freeze"/>
+  </text>
+
+  <text x="60" y="242" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" fill="#6e7681" opacity="0">
+    Gujrat, Pakistan  ·  BS IT, University of Gujrat  ·  CGPA 3.67
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.2s" fill="freeze"/>
+  </text>
+
+  <!-- pipeline strip -->
+  <path d="M60 307 H1070" stroke="#30363d" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" text-anchor="middle">
+    <rect x="60" y="290" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#2dd4bf;#30363d;#30363d" keyTimes="0;0.06;0.2;1" dur="4s" begin="0.056s" repeatCount="indefinite"/>
+    </rect>
+    <text x="135" y="312" fill="#c9d1d9">clean</text>
+
+    <rect x="275" y="290" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#2dd4bf;#30363d;#30363d" keyTimes="0;0.06;0.2;1" dur="4s" begin="0.908s" repeatCount="indefinite"/>
+    </rect>
+    <text x="350" y="312" fill="#c9d1d9">chunk</text>
+
+    <rect x="490" y="290" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#2dd4bf;#30363d;#30363d" keyTimes="0;0.06;0.2;1" dur="4s" begin="1.76s" repeatCount="indefinite"/>
+    </rect>
+    <text x="565" y="312" fill="#c9d1d9">embed</text>
+
+    <rect x="705" y="290" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#2dd4bf;#30363d;#30363d" keyTimes="0;0.06;0.2;1" dur="4s" begin="2.612s" repeatCount="indefinite"/>
+    </rect>
+    <text x="780" y="312" fill="#c9d1d9">search</text>
+
+    <rect x="920" y="290" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#2dd4bf;#30363d;#30363d" keyTimes="0;0.06;0.2;1" dur="4s" begin="3.464s" repeatCount="indefinite"/>
+    </rect>
+    <text x="995" y="312" fill="#c9d1d9">answer</text>
+  </g>
+
+  <circle r="5" fill="#2dd4bf">
+    <animateMotion path="M60 307 H1070" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="1140" y="312" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#6e7681" text-anchor="middle" opacity="0.0">.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="RAG results: meaning search 7 of 15, hybrid search 10 of 15, keyword search 11 of 15 at k equals 10. Answers judged by hand: 8 correct, 3 partly correct, 4 refused.">
+  <rect x="1" y="1" width="998" height="378" rx="14" fill="#0d1117" stroke="#30363d"/>
+
+  <g font-family="SFMono-Regular, Consolas, Menlo, monospace">
+    <text x="36" y="46" font-size="13" fill="#6e7681">RETRIEVAL  ·  questions found out of 15  ·  top 10 chunks</text>
+
+    <!-- meaning -->
+    <text x="36" y="96" font-size="16" fill="#c9d1d9">Meaning</text>
+    <rect x="190" y="78" width="600" height="26" rx="6" fill="#161b22"/>
+    <rect x="190" y="78" width="0" height="26" rx="6" fill="#6e7681">
+      <animate attributeName="width" from="0" to="280" dur="1s" begin="0.2s" fill="freeze"/>
+    </rect>
+    <text x="806" y="97" font-size="16" fill="#8b949e">7 / 15</text>
+
+    <!-- hybrid -->
+    <text x="36" y="146" font-size="16" fill="#f0f6fc" font-weight="700">Hybrid</text>
+    <rect x="190" y="128" width="600" height="26" rx="6" fill="#161b22"/>
+    <rect x="190" y="128" width="0" height="26" rx="6" fill="#2dd4bf">
+      <animate attributeName="width" from="0" to="400" dur="1s" begin="0.4s" fill="freeze"/>
+    </rect>
+    <text x="806" y="147" font-size="16" fill="#2dd4bf" font-weight="700">10 / 15</text>
+    <text x="890" y="147" font-size="12" fill="#2dd4bf">my pick</text>
+
+    <!-- keyword -->
+    <text x="36" y="196" font-size="16" fill="#c9d1d9">Keyword</text>
+    <rect x="190" y="178" width="600" height="26" rx="6" fill="#161b22"/>
+    <rect x="190" y="178" width="0" height="26" rx="6" fill="#58a6ff">
+      <animate attributeName="width" from="0" to="440" dur="1s" begin="0.6s" fill="freeze"/>
+    </rect>
+    <text x="806" y="197" font-size="16" fill="#58a6ff">11 / 15</text>
+
+    <text x="36" y="228" font-size="12" fill="#6e7681">Start point: meaning search, top 3 = 6/15.</text>
+    <text x="36" y="244" font-size="12" fill="#6e7681">Keyword scored higher. I picked hybrid because it uses words and meaning (not yet proven better).</text>
+
+    <line x1="36" y1="260" x2="964" y2="260" stroke="#21262d"/>
+
+    <!-- answers -->
+    <text x="36" y="282" font-size="13" fill="#6e7681">ANSWERS  ·  judged by hand  ·  first run, 15 answerable questions</text>
+
+    <rect x="36" y="298" width="0" height="26" rx="6" fill="#2dd4bf">
+      <animate attributeName="width" from="0" to="495" dur="1s" begin="0.8s" fill="freeze"/>
+    </rect>
+    <rect x="534" y="298" width="0" height="26" rx="6" fill="#d29922">
+      <animate attributeName="width" from="0" to="183" dur="1s" begin="1.0s" fill="freeze"/>
+    </rect>
+    <rect x="720" y="298" width="0" height="26" rx="6" fill="#f85149" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="244" dur="1s" begin="1.2s" fill="freeze"/>
+    </rect>
+
+    <text x="36" y="350" font-size="14" fill="#2dd4bf">8 correct</text>
+    <text x="534" y="350" font-size="14" fill="#d29922">3 partly correct</text>
+    <text x="720" y="350" font-size="14" fill="#f85149">4 refused</text>
+    <text x="964" y="350" font-size="12" fill="#6e7681" text-anchor="end">rerun: 7 / 3 / 5</text>
+  </g>
+</svg>
